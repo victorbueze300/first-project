@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel - Real Estate Chatbot</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Admin Panel</h1>
+      <div>
+        <label>Admin Password <input type="password" id="adminPassword" placeholder="Enter password" /></label>
+      </div>
+    </header>
+
+    <main class="container admin">
+      <section class="settings">
+        <h2>Settings</h2>
+        <div class="form-row">
+          <label>Background Color <input type="color" id="bgColor" /></label>
+          <label>Funds ($) <input type="number" id="fundsInput" min="0" step="1" /></label>
+          <button id="saveSettings">Save Settings</button>
+        </div>
+      </section>
+
+      <section class="faqs-admin">
+        <h2>Manage FAQs</h2>
+        <form id="faqForm" class="faq-form">
+          <input type="hidden" id="faqId" />
+          <input type="text" id="faqQuestion" placeholder="Question" required />
+          <textarea id="faqAnswer" placeholder="Answer" required></textarea>
+          <button type="submit">Save FAQ</button>
+          <button type="button" id="resetFaq">Clear</button>
+        </form>
+
+        <ul id="adminFaqList" class="admin-faq-list"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <a href="/">Back to Chat</a>
+    </footer>
+  </div>
+
+  <script src="/static/admin.js"></script>
+</body>
+</html>
